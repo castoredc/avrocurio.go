@@ -1,6 +1,6 @@
 services:
   apicurio-registry:
-    image: apicurio/apicurio-registry:latest-release@sha256:9464d0de6394e543efeea829aee07bff52c5cccee7bba362cf96e02de48da453
+    image: apicurio/apicurio-registry:latest-release@sha256:b60915d376d026340cb677286017e4f1df9351a3e4f95acbe63e0d43ab7dd962
     ports:
       - "127.0.0.1:8080:8080"
   apicurio-registry-ui:
